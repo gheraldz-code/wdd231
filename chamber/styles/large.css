@@ -30,7 +30,7 @@
         padding: 0.7rem 1rem;
     }
 
-    /* Main Content */
+    /* Main Sections */
     .directory-section,
     .current-events,
     .weather-section,
@@ -49,8 +49,9 @@
         justify-content: space-between;
     }
 
-    /* Members Grid */
-    .members-grid {
+    /* Members Grid and Spotlights */
+    .members-grid,
+    #spotlights-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1.5rem;
     }
@@ -81,20 +82,14 @@
         font-size: 1.25rem;
     }
 
-    /* Events */
-    .events-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1.5rem;
-    }
-
-    /* Weather */
+    /* Events and Weather */
+    .events-grid,
     #weather-forecast {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
-    /* Company Spotlights */
-    #spotlights-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .events-grid {
+        gap: 1.5rem;
     }
 
     /* Footer */
@@ -112,8 +107,9 @@
         padding: 0 0 0 2rem;
     }
 
-    /* Join Page */
-    .join-section {
+    /* Join and Thank You Pages */
+    .join-section,
+    .thankyou-section {
         padding: 3rem 2rem;
     }
 
@@ -123,26 +119,19 @@
         gap: 2rem;
     }
 
-    .membership-form {
+    .membership-form,
+    .application-summary {
         padding: 2rem;
     }
 
     .cards-container {
         grid-template-columns: 1fr;
     }
-
-    /* Thank You Page */
-    .thankyou-section {
-        padding: 3rem 2rem;
-    }
-
-    .application-summary {
-        padding: 2rem;
-    }
 }
 
 @media screen and (min-width: 1024px) {
 
+    /* Members Grid and Spotlights */
     .members-grid,
     #spotlights-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
