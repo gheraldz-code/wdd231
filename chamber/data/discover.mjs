@@ -2,13 +2,13 @@ export const discoverPlaces = [
     {
         name: "Plaza 24 de Septiembre",
         address: "Historic city center, Santa Cruz de la Sierra, Bolivia.",
-        description: "The heart of Santa Cruz de la Sierra. This historic square is surrounded by important buildings, large trees, gardens, and traditional gathering places. It is an ideal location to experience local culture and daily life.",
+        description: "The center or heart of Santa Cruz de la Sierra. This historic square is surrounded by important buildings, large trees, gardens, and traditional gathering places. It is an ideal location to experience local culture and daily life.",
         image: "images/discover/plaza-24-septiembre.webp"
     },
     {
         name: "Cathedral Basilica of San Lorenzo",
         address: "Plaza 24 de Septiembre, Santa Cruz de la Sierra, Bolivia.",
-        description: "One of the most recognizable landmarks in Santa Cruz. This historic cathedral features impressive brick architecture, a beautiful interior, and an important collection of religious art.",
+        description: "One of the most recognizable landmarks in Santa Cruz de la Sierra. This historic cathedral features impressive brick architecture, a beautiful interior, and an important collection of religious art.",
         image: "images/discover/catedral.webp"
     },
     {

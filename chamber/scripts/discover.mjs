@@ -9,7 +9,7 @@ setupNavigation();
 function displayDiscoverPlaces(places) {
     const discoverGrid = document.querySelector("#discover-grid");
 
-    places.forEach((place, index) => {
+    places.forEach((place, index) => { // for the images
         const card = document.createElement("article");
         card.classList.add("discover-card", `card-${index + 1}`);
 
@@ -17,7 +17,6 @@ function displayDiscoverPlaces(places) {
         heading.textContent = place.name;
 
         const figure = document.createElement("figure");
-
         const image = document.createElement("img");
         image.src = place.image;
         image.alt = place.name;
@@ -25,7 +24,7 @@ function displayDiscoverPlaces(places) {
         image.height = 200;
         image.loading = "lazy";
 
-        figure.appendChild(image);
+        figure.appendChild(image); // put the image
 
         const address = document.createElement("address");
         address.textContent = place.address;
@@ -33,9 +32,9 @@ function displayDiscoverPlaces(places) {
         const description = document.createElement("p");
         description.textContent = place.description;
 
-        const button = document.createElement("button");
+        const button = document.createElement("button"); // here only the buttons are added
         button.type = "button";
-        button.textContent = "Learn More";
+        button.textContent = "Learn More"; // the caption
 
         card.append(
             heading,
