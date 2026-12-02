@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Guely Studio, handmade embroidered book covers, personalized planners, notebooks, and stationery crafted with care.">
+    <meta name="author" content="Henry Gerald Zubieta Gutierrez">
+
+    <meta property="og:title" content="Guely Studio | Handmade Bookbinding">
+    <meta property="og:description" content="Explore personalized embroidered book covers, planners, notebooks, and handmade stationery.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://gheraldz-code.github.io/wdd231/project/images/hero.webp">
+    <meta property="og:url" content="https://gheraldz-code.github.io/wdd231/project/">
+
+    <title>Guely Studio | Handmade Bookbinding</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script type="module" src="scripts/main.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo" aria-label="Guely Studio Home">
+                <span class="logo-name">Guely Studio</span>
+                <span class="logo-tagline">Handmade with love</span>
+            </a>
+
+            <button id="menu-button" class="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav id="navigation" class="navigation">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">Thoughtfully handmade</p>
+                <h1>Beautifully Crafted, Uniquely Yours</h1>
+                <p>
+                    Discover personalized embroidered book covers,
+                    planners, notebooks, and stationery made with care.
+                </p>
+                <a href="collections.html" class="button">
+                    Explore Our Collections
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero.png"
+                    alt="Handmade embroidered book cover"
+                    fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="welcome">
+            <h2>Welcome to Guely Studio</h2>
+            <p>
+                We believe that everyday objects can become something
+                special. Each creation is carefully handmade and
+                personalized to reflect your style and personality.
+            </p>
+        </section>
+
+        <section class="featured">
+            <h2>Discover Our Collections</h2>
+            <p>Explore our handmade creations and find something special.</p>
+
+            <div id="featured-products" class="product-grid">
+                <!-- Featured products will be generated using JavaScript -->
+            </div>
+
+            <a href="collections.html" class="button">
+                View All Collections
+            </a>
+        </section>
+
+        <section class="call-to-action">
+            <h2>Made Just for You</h2>
+            <p>
+                Have an idea for a personalized creation?
+                We would love to hear from you.
+            </p>
+            <a href="contact.html" class="button">
+                Get in Touch
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>Guely Studio</h2>
+                <p>Handmade with love and creativity.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Project</h3>
+                <p>
+                    <a href="https://github.com/gheraldz-code/wdd231"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub Repository
+                    </a>
+                </p>
+                <p>
+                    <a href="#" id="video-link">
+                        Project Demonstration Video
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="current-year"></span> Guely Studio.
+            All rights reserved.
+        </p>
+        <p>WDD231 Web Frontend Development | Henry Gerald Zubieta Gutierrez</p>
+    </footer>
+</body>
+
+</html>

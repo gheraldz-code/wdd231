@@ -1,0 +1,112 @@
+/***********************
+    Large Screen Styles
+************************/
+
+@media screen and (min-width: 768px) {
+
+    /* Header and Navigation */
+
+    .header-content {
+        flex-wrap: nowrap;
+        padding: 1rem 2rem;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        width: auto;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .navigation a {
+        padding: 0.65rem 1rem;
+    }
+
+    /* Main Content */
+
+    main {
+        padding: 2rem;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    /* Hero Section */
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 3rem;
+        padding: 3rem 0;
+    }
+
+    .hero-content {
+        text-align: left;
+    }
+
+    .hero-image img {
+        max-height: 500px;
+    }
+
+    /* Welcome Section */
+
+    .welcome {
+        max-width: 850px;
+        margin: 0 auto 4rem;
+        padding: 3rem 2rem;
+    }
+
+    /* Featured Products */
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    /* Call to Action */
+
+    .call-to-action {
+        padding: 3rem;
+    }
+
+
+    /* Collections Page */
+
+    .page-intro {
+        padding: 3rem 2rem;
+    }
+
+    .catalog-filters {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+
+    /* Footer */
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .footer-content > div {
+        flex: 1;
+    }
+}

@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "name": "Floral Scripture Cover",
+        "category": "Scripture Covers",
+        "description": "A personalized fabric cover with delicate floral embroidery.",
+        "materials": "Cotton fabric and embroidery thread",
+        "image": "images/products/floral-scripture.webp",
+        "customization": "Name, colors and embroidery design"
+    },
+    {
+        "id": 2,
+        "name": "Minimalist Scripture Cover",
+        "category": "Scripture Covers",
+        "description": "An elegant scripture cover with a simple embroidered design.",
+        "materials": "Linen fabric and embroidery thread",
+        "image": "images/products/minimalist-scripture.webp",
+        "customization": "Name and thread colors"
+    },
+    {
+        "id": 3,
+        "name": "Personalized Scripture Cover",
+        "category": "Scripture Covers",
+        "description": "A handmade cover featuring personalized embroidered lettering.",
+        "materials": "Cotton fabric and embroidery thread",
+        "image": "images/products/personalized-scripture.webp",
+        "customization": "Name, initials and colors"
+    },
+    {
+        "id": 4,
+        "name": "Botanical Scripture Cover",
+        "category": "Scripture Covers",
+        "description": "A nature-inspired cover with beautiful botanical embroidery.",
+        "materials": "Textured fabric and embroidery thread",
+        "image": "images/products/botanical-scripture.webp",
+        "customization": "Botanical design and colors"
+    },
+    {
+        "id": 5,
+        "name": "Classic Scripture Cover",
+        "category": "Scripture Covers",
+        "description": "A timeless handmade cover for everyday scripture study.",
+        "materials": "Cotton fabric and decorative lining",
+        "image": "images/products/classic-scripture.webp",
+        "customization": "Fabric and embroidery colors"
+    },
+    {
+        "id": 6,
+        "name": "Daily Planner",
+        "category": "Planners",
+        "description": "A personalized planner designed to organize everyday activities.",
+        "materials": "Paper, fabric and embroidery thread",
+        "image": "images/products/daily-planner.webp",
+        "customization": "Name, cover design and colors"
+    },
+    {
+        "id": 7,
+        "name": "Weekly Planner",
+        "category": "Planners",
+        "description": "A practical planner for organizing weekly goals and activities.",
+        "materials": "Printed paper and fabric cover",
+        "image": "images/products/weekly-planner.webp",
+        "customization": "Cover design and personalization"
+    },
+    {
+        "id": 8,
+        "name": "Study Planner",
+        "category": "Planners",
+        "description": "A planner created to organize study schedules and academic goals.",
+        "materials": "Paper and embroidered fabric",
+        "image": "images/products/study-planner.webp",
+        "customization": "Name and cover colors"
+    },
+    {
+        "id": 9,
+        "name": "Goal Planner",
+        "category": "Planners",
+        "description": "A personalized planner for tracking personal goals and progress.",
+        "materials": "Paper and fabric cover",
+        "image": "images/products/goal-planner.webp",
+        "customization": "Cover design and colors"
+    },
+    {
+        "id": 10,
+        "name": "Floral Notebook",
+        "category": "Notebooks",
+        "description": "A handmade notebook featuring delicate floral details.",
+        "materials": "Paper, cotton fabric and embroidery thread",
+        "image": "images/products/floral-notebook.webp",
+        "customization": "Name and floral embroidery"
+    },
+    {
+        "id": 11,
+        "name": "Personalized Journal",
+        "category": "Notebooks",
+        "description": "A personal journal with a customized handmade cover.",
+        "materials": "Paper and decorative fabric",
+        "image": "images/products/personalized-journal.webp",
+        "customization": "Name, initials and colors"
+    },
+    {
+        "id": 12,
+        "name": "Creative Notebook",
+        "category": "Notebooks",
+        "description": "A notebook for sketches, ideas and creative inspiration.",
+        "materials": "Paper and embroidered fabric",
+        "image": "images/products/creative-notebook.webp",
+        "customization": "Cover design and colors"
+    },
+    {
+        "id": 13,
+        "name": "Handmade Bookmark",
+        "category": "Stationery",
+        "description": "A decorative handmade bookmark for your favorite books.",
+        "materials": "Fabric and embroidery thread",
+        "image": "images/products/handmade-bookmark.webp",
+        "customization": "Colors and embroidered details"
+    },
+    {
+        "id": 14,
+        "name": "Fabric Pencil Case",
+        "category": "Stationery",
+        "description": "A practical fabric pencil case with personalized details.",
+        "materials": "Cotton fabric and zipper",
+        "image": "images/products/fabric-pencil-case.webp",
+        "customization": "Fabric colors and embroidery"
+    },
+    {
+        "id": 15,
+        "name": "Personalized Stationery Set",
+        "category": "Stationery",
+        "description": "A coordinated handmade stationery set with personalized details.",
+        "materials": "Paper, fabric and embroidery thread",
+        "image": "images/products/stationery-set.webp",
+        "customization": "Colors, names and design"
+    }
+]
