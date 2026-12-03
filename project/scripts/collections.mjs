@@ -7,6 +7,9 @@ const productsContainer = document.querySelector("#products-container");
 const categoryFilter = document.querySelector("#category-filter");
 const productCount = document.querySelector("#product-count");
 const catalogMessage = document.querySelector("#catalog-message");
+const productDialog = document.querySelector("#product-dialog");
+const dialogDetails = document.querySelector("#dialog-details");
+const closeDialog = document.querySelector("#close-dialog");
 
 // Product data
 let products = [];
@@ -82,6 +85,64 @@ function displayProducts(productList) {
         productsContainer.appendChild(card);
     });
 }
+
+/* =========================
+   Product Details Dialog
+========================= */
+
+function showProductDetails(productId) {
+
+    const product = products.find(item =>
+        item.id === Number(productId)
+    );
+
+    if (!product) return;
+
+    dialogDetails.innerHTML = `
+        <h2 id="dialog-title">${product.name}</h2>
+
+        <p class="product-category">${product.category}</p>
+
+        <p>${product.description}</p>
+
+        <h3>Materials</h3>
+        <p>${product.materials}</p>
+
+        <h3>Customization</h3>
+        <p>${product.customization}</p>
+    `;
+
+    productDialog.showModal();
+}
+
+/* =========================
+   Open Product Dialog (for all of them)
+========================= */
+
+productsContainer.addEventListener("click", event => {
+
+    if (event.target.classList.contains("details-button")) {
+
+        const productId = event.target.dataset.id;
+
+        showProductDetails(productId);
+    }
+});
+
+/* =========================
+   Close Product Dialog
+========================= */
+
+closeDialog.addEventListener("click", () => {
+    productDialog.close();
+});
+
+productDialog.addEventListener("click", event => {
+
+    if (event.target === productDialog) {
+        productDialog.close();
+    }
+});
 
 /* =========================
    Filter Products

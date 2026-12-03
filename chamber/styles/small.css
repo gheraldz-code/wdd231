@@ -58,10 +58,6 @@ header {
     color: var(--color-text-light);
 }
 
-.site-brand:hover {
-    text-decoration: none;
-}
-
 .brand-name {
     font-size: 1.4rem;
     font-weight: 700;
