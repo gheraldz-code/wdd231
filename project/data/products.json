@@ -21,7 +21,7 @@
         "id": 3,
         "name": "Personalized Scripture Cover",
         "category": "Scripture Covers",
-        "description": "A handmade cover featuring personalized embroidered lettering.",
+        "description": "A cover featuring personalized printed lettering.",
         "materials": "Cotton fabric and embroidery thread",
         "image": "images/products/personalized-scripture.webp",
         "customization": "Name, initials and colors"
@@ -31,7 +31,7 @@
         "name": "Botanical Scripture Cover",
         "category": "Scripture Covers",
         "description": "A nature-inspired cover with beautiful botanical embroidery.",
-        "materials": "Textured fabric and embroidery thread",
+        "materials": "Textured fabric and printed lettering",
         "image": "images/products/botanical-scripture.webp",
         "customization": "Botanical design and colors"
     },
@@ -39,8 +39,8 @@
         "id": 5,
         "name": "Classic Scripture Cover",
         "category": "Scripture Covers",
-        "description": "A timeless handmade cover for everyday scripture study.",
-        "materials": "Cotton fabric and decorative lining",
+        "description": "A personalized cover for everyday scripture study.",
+        "materials": "Textured fabric and printed lettering",
         "image": "images/products/classic-scripture.webp",
         "customization": "Fabric and embroidery colors"
     },
@@ -103,17 +103,17 @@
         "name": "Creative Notebook",
         "category": "Notebooks",
         "description": "A notebook for sketches, ideas and creative inspiration.",
-        "materials": "Paper and embroidered fabric",
-        "image": "images/products/creative-notebook.webp",
-        "customization": "Cover design and colors"
+        "materials": "Paper and leather",
+        "image": "images/products/leather-notebook.webp",
+        "customization": "Elegant cover design"
     },
     {
         "id": 13,
-        "name": "Handmade Bookmark",
+        "name": "Handmade Book",
         "category": "Stationery",
-        "description": "A decorative handmade bookmark for your favorite books.",
+        "description": "A decorative handmade book for your favorite books.",
         "materials": "Fabric and embroidery thread",
-        "image": "images/products/handmade-bookmark.webp",
+        "image": "images/products/handmade-book.webp",
         "customization": "Colors and embroidered details"
     },
     {

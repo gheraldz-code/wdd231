@@ -5,16 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Explore handmade embroidered scripture covers, planners, notebooks and personalized stationery at Guely Studio.">
+    <meta name="description" content="Explore personalized handmade book covers, planners, notebooks, and stationery. Contact Guely Studio for custom orders and questions.">
     <meta name="author" content="Henry Gerald Zubieta Gutierrez">
 
     <meta property="og:title" content="Contact | Guely Studio">
-    <meta property="og:description" content="Discover our handmade and personalized stationery collections.">
+    <meta property="og:description" content="Contact Guely Studio to ask questions or request a personalized handmade creation.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://gheraldz-code.github.io/wdd231/project/images/hero.webp">
     <meta property="og:url" content="https://gheraldz-code.github.io/wdd231/project/contact.html">
 
-    <title>Collections | Guely Studio</title>
+    <title>Contact | Guely Studio</title>
 
     <link rel="icon" href="images/favicon.ico">
     <link rel="stylesheet" href="styles/normalize.css">
@@ -51,6 +51,88 @@
     </header>
 
     <main>
+        <section class="page-intro">
+            <h1>Get in Touch</h1>
+            <p>
+                Have an idea for a personalized creation?
+                We would love to hear from you.
+                Send us a message and let's create something special.
+            </p>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-intro">
+                <h2>Contact Guely Studio</h2>
+                <p>
+                    Whether you have a question about our collections
+                    or want to request a custom product, please complete
+                    the form below.
+                </p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        minlength="3"
+                        maxlength="60"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (Optional)</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        autocomplete="tel"
+                        placeholder="e.g. +591 70000000">
+                </div>
+
+                <div class="form-group">
+                    <label for="request-type">What can we help you with?</label>
+                    <select id="request-type" name="request-type" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="custom-order">Custom Order</option>
+                        <option value="product-question">Product Question</option>
+                        <option value="general-question">General Question</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        minlength="10"
+                        maxlength="500"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="button">
+                    Send Message
+                </button>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+        </section>
     </main>
 
     <footer>

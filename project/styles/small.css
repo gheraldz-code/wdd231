@@ -369,6 +369,150 @@ section {
 
 
 /* =========================
+   Contact Page
+========================= */
+
+.contact-section {
+    max-width: 750px;
+    margin: 0 auto 3rem;
+}
+
+.contact-intro {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-white);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+#form-message {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+
+/* =========================
+   Form Confirmation Page
+========================= */
+
+.confirmation-section {
+    max-width: 650px;
+    margin: 0 auto 4rem;
+    padding: 2rem 1.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-white);
+    text-align: center;
+}
+
+#confirmation-message {
+    margin-bottom: 2rem;
+}
+
+#confirmation-message p {
+    line-height: 1.6;
+}
+
+.confirmation-section .button {
+    display: inline-block;
+}
+
+.submission-details {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-background);
+    text-align: left;
+}
+
+.submission-details h3 {
+    margin-top: 0;
+    color: var(--color-primary);
+}
+
+.submission-details p {
+    overflow-wrap: anywhere;
+}
+
+#submitted-message {
+    white-space: pre-wrap;
+}
+
+
+/* =========================
+   Attributions Page
+========================= */
+
+.attributions-section {
+    max-width: 800px;
+    margin: 0 auto 4rem;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-white);
+}
+
+.attributions-section h2 {
+    margin-top: 1.5rem;
+    color: var(--color-primary);
+}
+
+.attributions-section h2:first-child {
+    margin-top: 0;
+}
+
+.attributions-section p {
+    line-height: 1.6;
+}
+
+/* =========================
    Footer
 ========================= */
 
