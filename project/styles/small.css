@@ -16,7 +16,7 @@
     --color-gray:#FFFFFF4D;
 
     --font-heading: Georgia, serif;
-    --font-body: Arial, sans-serif;
+    --font-body: "Roboto", Arial, sans-serif;
 
     --max-width: 1200px;
 }
@@ -459,10 +459,6 @@ section {
     margin-bottom: 2rem;
 }
 
-#confirmation-message p {
-    line-height: 1.6;
-}
-
 .confirmation-section .button {
     display: inline-block;
 }
@@ -512,9 +508,6 @@ section {
     margin-top: 0;
 }
 
-.attributions-section p {
-    line-height: 1.6;
-}
 
 /* =========================
    Footer
@@ -528,17 +521,14 @@ footer {
 }
 
 footer h2,
-footer h3 {
+footer h3,
+footer a {
     color: var(--color-white);
 }
 
 footer ul {
     padding: 0;
     list-style: none;
-}
-
-footer a {
-    color: var(--color-white);
 }
 
 footer a:hover {

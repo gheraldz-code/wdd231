@@ -11,7 +11,7 @@
     <meta property="og:title" content="Attributions | Guely Studio">
     <meta property="og:description" content="Acknowledgments for the resources used on the Guely Studio website.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="images/hero.png">
+    <meta property="og:image" content="images/hero.webp">
     <meta property="og:url" content="https://gheraldz-code.github.io/wdd231/project/attributions.html">
     
     <!-- Google Fonts -->
@@ -32,14 +32,19 @@
 <body>
     <header>
         <div class="header-content">
-            <a class="logo" href="index.html">Guely Studio</a>
+            <a href="index.html" class="logo" aria-label="Guely Studio Home">
+                <span class="logo-name">Guely Studio</span>
+                <span class="logo-tagline">Handmade with love</span>
+            </a>
 
-            <button id="menu-button" aria-label="Open navigation menu"
-                aria-expanded="false">
-                <span class="menu-icon"></span>
+            <button id="menu-button" class="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation">
+                ☰
             </button>
 
-            <nav id="nav-menu">
+            <nav id="navigation" class="navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="collections.html">Collections</a></li>
@@ -52,6 +57,7 @@
     <main>
         <section class="page-intro">
             <h1>Attributions</h1>
+
             <p>
                 This page acknowledges the sources of images,
                 icons, fonts, and other resources used on the
@@ -62,19 +68,43 @@
         <section class="attributions-section">
             <h2>Images</h2>
             <p>
-                Image credits and sources will be listed here.
+                Product photographs were taken by Guely Studio.
+                The hero image was generated using artificial intelligence based on photographs of the original products.
             </p>
 
-            <h2>Icons and Fonts</h2>
+
+            <h2>Fonts</h2>
+            
             <p>
-                Credits for external icons and fonts will be
-                listed here, when applicable.
+                <strong>Roboto:</strong> Provided by Google Fonts.
+                Designed by Christian Robertson and contributors.
+                Licensed under the SIL Open Font License 1.1.
             </p>
+
+            <p>
+                <a href="https://fonts.google.com/specimen/Roboto"
+                target="_blank" rel="noopener noreferrer">
+                    Google Fonts - Roboto
+                </a>
+            </p>
+
+            <p>
+                <strong>Georgia:</strong> System serif font.
+            </p>
+
+            <p>
+                <a href="https://openfontlicense.org/"
+                target="_blank" rel="noopener noreferrer">
+                    SIL Open Font License
+                </a>
+            </p>
+
 
             <h2>Data and Other Resources</h2>
+            
             <p>
-                Product information is maintained in the
-                website's local JSON data file.
+                Product information is stored in a local JSON file
+                and retrieved asynchronously using the JavaScript Fetch API.
             </p>
         </section>
     </main>

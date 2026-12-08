@@ -28,15 +28,6 @@
     },
     {
         "id": 4,
-        "name": "Botanical Scripture Cover",
-        "category": "Scripture Covers",
-        "description": "A nature-inspired cover with beautiful botanical embroidery.",
-        "materials": "Textured fabric and printed lettering",
-        "image": "images/products/botanical-scripture.webp",
-        "customization": "Botanical design and colors"
-    },
-    {
-        "id": 5,
         "name": "Classic Scripture Cover",
         "category": "Scripture Covers",
         "description": "A personalized cover for everyday scripture study.",
@@ -45,7 +36,7 @@
         "customization": "Fabric and embroidery colors"
     },
     {
-        "id": 6,
+        "id": 5,
         "name": "Daily Planner",
         "category": "Planners",
         "description": "A personalized planner designed to organize everyday activities.",
@@ -54,7 +45,7 @@
         "customization": "Name, cover design and colors"
     },
     {
-        "id": 7,
+        "id": 6,
         "name": "Weekly Planner",
         "category": "Planners",
         "description": "A practical planner for organizing weekly goals and activities.",
@@ -63,7 +54,7 @@
         "customization": "Cover design and personalization"
     },
     {
-        "id": 8,
+        "id": 7,
         "name": "Study Planner",
         "category": "Planners",
         "description": "A planner created to organize study schedules and academic goals.",
@@ -72,13 +63,22 @@
         "customization": "Name and cover colors"
     },
     {
-        "id": 9,
+        "id": 8,
         "name": "Goal Planner",
         "category": "Planners",
         "description": "A personalized planner for tracking personal goals and progress.",
         "materials": "Paper and fabric cover",
         "image": "images/products/goal-planner.webp",
         "customization": "Cover design and colors"
+    },
+    {
+        "id": 9,
+        "name": "Denim & Leather Artisan Notebook",
+        "category": "Notebooks",
+        "description": "A handcrafted notebook featuring a durable denim cover with a functional pocket, a stitched leather spine, and an elastic closure with a pen holder.",
+        "materials": "Denim fabric, genuine leather, waxed thread, and elastic band",
+        "image": "images/products/denim-leather-notebook.webp",
+        "customization": "Leather tone, thread color, and interior pages"
     },
     {
         "id": 10,
