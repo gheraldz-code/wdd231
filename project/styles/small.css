@@ -14,6 +14,7 @@
     --color-dark-60:#00000099;
     --color-dark-12:#0000001F;
     --color-gray:#FFFFFF4D;
+    --color-transparent: #00000000;
 
     --font-heading: Georgia, serif;
     --font-body: "Roboto", Arial, sans-serif;
@@ -113,7 +114,7 @@ header {
 .menu-button {
     border: 1px solid var(--color-primary);
     border-radius: 5px;
-    background-color: transparent;
+    background-color: var(--color-transparent);
     color: var(--color-primary);
     cursor: pointer;
     font-size: 1.7rem;
@@ -319,7 +320,7 @@ section {
     top: 0.5rem;
     right: 0.75rem;
     border: none;
-    background: transparent;
+    background: var(--color-transparent);
     color: var(--color-primary);
     cursor: pointer;
     font-size: 2rem;
@@ -457,10 +458,6 @@ section {
 
 #confirmation-message {
     margin-bottom: 2rem;
-}
-
-.confirmation-section .button {
-    display: inline-block;
 }
 
 .submission-details {

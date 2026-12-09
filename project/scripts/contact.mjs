@@ -1,4 +1,6 @@
 // Contact form submission
+import "./main.mjs";
+
 const contactForm = document.querySelector("#contact-form");
 
 if (contactForm) {

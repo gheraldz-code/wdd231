@@ -1,4 +1,6 @@
 // Display contact form submission
+import "./main.mjs";
+
 const confirmationMessage = document.querySelector("#confirmation-message");
 
 // Read form data from URL Search Params

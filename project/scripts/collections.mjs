@@ -1,6 +1,7 @@
 /* =========================
    Product Catalog
 ========================= */
+import "./main.mjs";
 
 // HTML elements
 const productsContainer = document.querySelector("#products-container");
