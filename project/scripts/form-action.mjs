@@ -1,11 +1,16 @@
 // Display contact form submission
 const confirmationMessage = document.querySelector("#confirmation-message");
 
-const savedSubmission = localStorage.getItem("guelyContactSubmission");
+// Read form data from URL Search Params
+const params = new URLSearchParams(window.location.search);
 
-if (confirmationMessage && savedSubmission) {
-    const contactData = JSON.parse(savedSubmission);
+const name = params.get("name");
+const email = params.get("email");
+const phone = params.get("phone");
+const requestType = params.get("request-type");
+const message = params.get("message");
 
+if (confirmationMessage && name && email && requestType && message) {
     confirmationMessage.innerHTML = `
         <h2>Thank you, <span id="customer-name"></span>!</h2>
         <p>Your message has been successfully received.</p>
@@ -23,16 +28,15 @@ if (confirmationMessage && savedSubmission) {
         <p>We appreciate your interest in Guely Studio!</p>
     `;
 
-    document.querySelector("#customer-name").textContent = contactData.name;
-    document.querySelector("#submitted-name").textContent = contactData.name;
-    document.querySelector("#submitted-email").textContent = contactData.email;
+    document.querySelector("#customer-name").textContent = name;
+    document.querySelector("#submitted-name").textContent = name;
+    document.querySelector("#submitted-email").textContent = email;
     document.querySelector("#submitted-phone").textContent =
-        contactData.phone || "Not provided";
-    document.querySelector("#submitted-type").textContent =
-        contactData.requestType;
-    document.querySelector("#submitted-message").textContent =
-        contactData.message;
+        phone || "Not provided";
+    document.querySelector("#submitted-type").textContent = requestType;
+    document.querySelector("#submitted-message").textContent = message;
 
+    // Remove saved submission from Local Storage
     localStorage.removeItem("guelyContactSubmission");
 
 } else if (confirmationMessage) {

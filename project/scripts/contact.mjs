@@ -1,8 +1,6 @@
 // Contact form submission
 const contactForm = document.querySelector("#contact-form");
 
-const formMessage = document.querySelector("#form-message");
-
 if (contactForm) {
     contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
@@ -23,11 +21,22 @@ if (contactForm) {
             submittedAt: new Date().toISOString()
         };
 
+        // Save submission in Local Storage
         localStorage.setItem(
             "guelyContactSubmission",
             JSON.stringify(contactData)
         );
 
-        window.location.href = "form-action.html";
+        // Create URL Search Params
+        const params = new URLSearchParams();
+
+        params.set("name", contactData.name);
+        params.set("email", contactData.email);
+        params.set("phone", contactData.phone);
+        params.set("request-type", contactData.requestType);
+        params.set("message", contactData.message);
+
+        // Redirect to the confirmation page with form data
+        window.location.href = `form-action.html?${params.toString()}`;
     });
 }
