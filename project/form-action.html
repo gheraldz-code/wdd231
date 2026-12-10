@@ -29,14 +29,19 @@
 <body>
     <header>
         <div class="header-content">
-            <a class="logo" href="index.html">Guely Studio</a>
+            <a href="index.html" class="logo" aria-label="Guely Studio Home">
+                <span class="logo-name">Guely Studio</span>
+                <span class="logo-tagline">Handmade with love</span>
+            </a>
 
-            <button id="menu-button" aria-label="Open navigation menu"
-                aria-expanded="false">
-                <span class="menu-icon"></span>
+            <button id="menu-button" class="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation">
+                ☰
             </button>
 
-            <nav id="nav-menu">
+            <nav id="navigation" class="navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="collections.html">Collections</a></li>
